@@ -1,0 +1,10 @@
+**/*.cpg
+**/*.dbf
+**/*.pdf
+**/*.prj
+**/*.sbn
+**/*.sbx
+**/*.shp
+**/*.shx
+
+**/*.ipynb_checkpoints/**/*
